@@ -1,0 +1,19 @@
+Brand A Marketing Performance Report
+
+June 2026 campaign performance:
+
+Target CTR: 2.5%
+Actual CTR: 1.2%
+
+Target conversion rate: 4%
+Actual conversion rate: 2.1%
+
+The campaign generated strong impressions but relatively weak conversions.
+
+Possible reasons:
+- Creative-message mismatch
+- Weak product differentiation
+- Limited trust signals
+
+Recommended action:
+Test multiple creatives and emphasize product benefits and customer proof.
