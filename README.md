@@ -8,7 +8,7 @@ The system combines semantic retrieval, intent classification, Gemini-powered re
 
 
 
-##Live Prototype:
+## Live Prototype:
 https://think9-brain-obtv37ehwwiqhlou8uirhh.streamlit.app/
 
 ## Problem
