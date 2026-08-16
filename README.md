@@ -6,6 +6,11 @@ Think9 Brain is an AI-powered institutional intelligence prototype designed to h
 
 The system combines semantic retrieval, intent classification, Gemini-powered reasoning, conflict detection, and human-in-the-loop review to improve decision velocity and institutional memory.
 
+
+
+##Live Prototype:
+https://think9-brain-obtv37ehwwiqhlou8uirhh.streamlit.app/
+
 ## Problem
 
 As Think9 scales multiple brands, important knowledge becomes fragmented across product reports, customer feedback, marketing reports, meeting notes, SOPs, playbooks, vendor documents, and operational reports.
@@ -18,6 +23,7 @@ This causes:
 - Inconsistent decision-making
 - Slower execution
 - Difficulty reusing learnings across brands
+
 
 ## Solution
 
